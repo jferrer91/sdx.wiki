@@ -11,3 +11,6 @@ Communication paradigms
 * Stream oriented
 
 ## Remote invocation
+
+### Remote Procedure Call (RPC)
+### Remote Method Invocation (RMI)
